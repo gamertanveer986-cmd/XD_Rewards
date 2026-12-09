@@ -23,6 +23,7 @@ export type Database = {
           user_id: string
           watched_at: string | null
         }
+        ComputedFields: never
         Insert: {
           ad_duration: number
           completed?: boolean
@@ -50,6 +51,7 @@ export type Database = {
           provider: string
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           action?: string
           created_at?: string
@@ -72,6 +74,7 @@ export type Database = {
         Row: {
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           user_id: string
         }
@@ -91,6 +94,7 @@ export type Database = {
           updated_at: string | null
           updated_by: string | null
         }
+        ComputedFields: never
         Insert: {
           app_id: string
           banner_ad_unit_id?: string | null
@@ -121,13 +125,14 @@ export type Database = {
           created_at: string
           details: string
           id: string
-          metadata: Json
+          metadata: NonNullable<Json>
           severity: string
           status: string
           title: string
           updated_at: string
           user_id: string | null
         }
+        ComputedFields: never
         Insert: {
           action_taken?: string
           ai_reasoning?: string | null
@@ -135,7 +140,7 @@ export type Database = {
           created_at?: string
           details: string
           id?: string
-          metadata?: Json
+          metadata?: NonNullable<Json>
           severity?: string
           status?: string
           title: string
@@ -149,7 +154,7 @@ export type Database = {
           created_at?: string
           details?: string
           id?: string
-          metadata?: Json
+          metadata?: NonNullable<Json>
           severity?: string
           status?: string
           title?: string
@@ -160,7 +165,7 @@ export type Database = {
       }
       ai_bot_settings: {
         Row: {
-          config_json: Json
+          config_json: NonNullable<Json>
           created_at: string
           id: string
           is_enabled: boolean
@@ -168,8 +173,9 @@ export type Database = {
           setting_name: string
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
-          config_json?: Json
+          config_json?: NonNullable<Json>
           created_at?: string
           id?: string
           is_enabled?: boolean
@@ -178,7 +184,7 @@ export type Database = {
           updated_at?: string
         }
         Update: {
-          config_json?: Json
+          config_json?: NonNullable<Json>
           created_at?: string
           id?: string
           is_enabled?: boolean
@@ -198,6 +204,7 @@ export type Database = {
           updated_at: string | null
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string | null
           current_streak?: number
@@ -227,6 +234,7 @@ export type Database = {
           unlinked_at: string | null
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           device_id_hash: string
@@ -247,7 +255,7 @@ export type Database = {
       }
       gamification_config: {
         Row: {
-          config_json: Json
+          config_json: NonNullable<Json>
           feature_key: string
           feature_name: string
           id: string
@@ -255,8 +263,9 @@ export type Database = {
           updated_at: string | null
           updated_by: string | null
         }
+        ComputedFields: never
         Insert: {
-          config_json?: Json
+          config_json?: NonNullable<Json>
           feature_key: string
           feature_name: string
           id?: string
@@ -265,7 +274,7 @@ export type Database = {
           updated_by?: string | null
         }
         Update: {
-          config_json?: Json
+          config_json?: NonNullable<Json>
           feature_key?: string
           feature_name?: string
           id?: string
@@ -287,6 +296,7 @@ export type Database = {
           price: number
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           brand: string
           created_at?: string
@@ -323,6 +333,7 @@ export type Database = {
           status: string
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           amount_paid: number
           created_at?: string
@@ -367,6 +378,7 @@ export type Database = {
           redeemed_by: string | null
           value: number
         }
+        ComputedFields: never
         Insert: {
           code: string
           created_at?: string
@@ -401,6 +413,7 @@ export type Database = {
           updated_at: string | null
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string | null
           id?: string
@@ -429,6 +442,7 @@ export type Database = {
           sent_by: string | null
           title: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string | null
           id?: string
@@ -453,6 +467,7 @@ export type Database = {
           user_id: string
           window_start: string
         }
+        ComputedFields: never
         Insert: {
           endpoint: string
           id?: string
@@ -483,6 +498,7 @@ export type Database = {
           task_type: string
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           admin_notes?: string | null
           id?: string
@@ -520,6 +536,7 @@ export type Database = {
           spun_at: string | null
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           device_fingerprint?: string | null
           id?: string
@@ -547,6 +564,7 @@ export type Database = {
           task_id: string
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           answers?: Json | null
           completed_at?: string
@@ -579,19 +597,20 @@ export type Database = {
           description: string | null
           id: string
           is_active: boolean
-          questions: Json
+          questions: NonNullable<Json>
           reward_coins: number
           task_type: string
           time_limit_seconds: number | null
           title: string
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           description?: string | null
           id?: string
           is_active?: boolean
-          questions?: Json
+          questions?: NonNullable<Json>
           reward_coins?: number
           task_type?: string
           time_limit_seconds?: number | null
@@ -603,7 +622,7 @@ export type Database = {
           description?: string | null
           id?: string
           is_active?: boolean
-          questions?: Json
+          questions?: NonNullable<Json>
           reward_coins?: number
           task_type?: string
           time_limit_seconds?: number | null
@@ -620,6 +639,7 @@ export type Database = {
           updated_at: string | null
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           id?: string
           last_milestone_claimed?: number | null
@@ -645,6 +665,7 @@ export type Database = {
           transaction_type: string
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           amount: number
           created_at?: string | null
@@ -672,6 +693,7 @@ export type Database = {
           id: string
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           badge_description?: string | null
           badge_key: string
@@ -694,7 +716,7 @@ export type Database = {
         Row: {
           banned_by: string
           created_at: string
-          evidence: Json
+          evidence: NonNullable<Json>
           id: string
           is_active: boolean
           lifted_at: string | null
@@ -703,10 +725,11 @@ export type Database = {
           updated_at: string
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           banned_by?: string
           created_at?: string
-          evidence?: Json
+          evidence?: NonNullable<Json>
           id?: string
           is_active?: boolean
           lifted_at?: string | null
@@ -718,7 +741,7 @@ export type Database = {
         Update: {
           banned_by?: string
           created_at?: string
-          evidence?: Json
+          evidence?: NonNullable<Json>
           id?: string
           is_active?: boolean
           lifted_at?: string | null
@@ -737,6 +760,7 @@ export type Database = {
           read: boolean | null
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string | null
           id?: string
@@ -784,6 +808,7 @@ export type Database = {
           weekly_earnings: number
           withdrawable_balance: number
         }
+        ComputedFields: never
         Insert: {
           ads_watched?: number
           avatar_url?: string | null
@@ -845,6 +870,7 @@ export type Database = {
           role: Database["public"]["Enums"]["app_role"]
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string | null
           id?: string
@@ -869,6 +895,7 @@ export type Database = {
           referrals_count: number | null
           total_earnings: number | null
         }
+        ComputedFields: never
         Insert: {
           ads_watched?: number | null
           avatar_url?: string | null
@@ -959,7 +986,10 @@ export type Database = {
         Args: { p_user_id: string }
         Returns: undefined
       }
-      is_current_user_banned: { Args: never; Returns: Json }
+      is_current_user_banned: {
+        Args: Record<PropertyKey, never>
+        Returns: Json
+      }
       pay_pending_referral_bonus: {
         Args: { p_user_id: string }
         Returns: undefined
@@ -1051,7 +1081,10 @@ export type Database = {
         Returns: Json
       }
       spin_wheel: { Args: { p_user_id: string }; Returns: Json }
-      verify_admin_access: { Args: never; Returns: boolean }
+      verify_admin_access: {
+        Args: Record<PropertyKey, never>
+        Returns: boolean
+      }
     }
     Enums: {
       app_role: "admin" | "moderator" | "user"
